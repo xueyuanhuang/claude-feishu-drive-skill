@@ -71,7 +71,7 @@ lark-cli api POST "/open-apis/drive/v1/files/<FILE_TOKEN>/move" \
 | `/file/` | `file` |
 
 **FILE_TOKEN 提取方式：**
-- 从 URL 提取：`https://rockflow.feishu.cn/docx/Jg8KdzeCKoFwHRxeS6qcEytQnRe` → token 是 `Jg8KdzeCKoFwHRxeS6qcEytQnRe`
+- 从 URL 提取：`https://your-company.feishu.cn/docx/AbCdEfGhIjKlMnOpQrStUvWxYz` → token 是 `AbCdEfGhIjKlMnOpQrStUvWxYz`
 - 从 `docs +search` 结果中获取
 
 ### Step 4: 返回结果
@@ -88,8 +88,8 @@ lark-cli api POST "/open-apis/drive/v1/files/<FILE_TOKEN>/move" \
 └── 文件4
 
 🔗 文件夹链接：
-- 项目A: https://rockflow.feishu.cn/drive/folder/xxx
-- 子文件夹: https://rockflow.feishu.cn/drive/folder/yyy
+- 项目A: https://your-company.feishu.cn/drive/folder/xxx
+- 子文件夹: https://your-company.feishu.cn/drive/folder/yyy
 ```
 
 ## Rules
@@ -129,6 +129,6 @@ Claude：获取根目录 token → 创建文件夹 → 返回链接
 
 **示例 3：移动文件**
 ```
-用户：把这个文档 https://rockflow.feishu.cn/docx/xxx 移到"项目A"文件夹
+用户：把这个文档 https://your-company.feishu.cn/docx/xxx 移到"项目A"文件夹
 Claude：提取 token → 找到目标文件夹 token → 移动 → 确认
 ```
